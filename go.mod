@@ -10,7 +10,7 @@ tool (
 )
 
 require (
-	github.com/fmotalleb/go-tools v0.1.53
+	github.com/fmotalleb/go-tools v0.1.56
 	github.com/go-playground/validator/v10 v10.27.0
 	github.com/joho/godotenv v1.5.1
 	github.com/labstack/echo/v4 v4.13.4
